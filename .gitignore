@@ -1,0 +1,13 @@
+build/
+.qtcreator/
+tmp_praktika4/
+tmp_praktika4.zip
+rendered_mermaid/
+*.log
+
+# CMake / Qt generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+*_autogen/
+*.user
